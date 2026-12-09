@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="logo-title logo-description">
+  <title id="logo-title">Matthäus Werner – Gärtnerei Werner</title>
+  <desc id="logo-description">Grünes Blattzeichen mit weißem M, dem Schriftzug Matthäus Werner und den Angaben Gärtnerei Werner, gegründet 1912, Inhaber HANS SCHLUKER und Abschluss von Dauergrabpflegeverträgen.</desc>
+  <g fill="#173C2B">
+    <path d="M111 228C101 210 84 199 65 190 44 181 29 165 32 146 13 132 10 111 26 94 12 77 19 56 41 50 37 31 51 15 73 21 85 3 109 1 124 17 141 2 165 7 172 27 193 19 211 33 202 56 224 71 218 96 197 106 212 127 201 148 180 155 187 178 168 195 146 187 139 209 125 223 111 228Z"/>
+  </g>
+  <path d="M56 146V73h14l20 30 20-30h14v73h-15V99l-19 28-19-28v47H56Z" fill="#F3EFE4"/>
+  <text x="250" y="106" fill="#173C2B" font-family="Segoe Script, Brush Script MT, cursive" font-size="82" font-style="italic" font-weight="600" letter-spacing="-2">Matthäus Werner</text>
+  <text x="260" y="151" fill="#173C2B" font-family="DM Sans, Segoe UI, sans-serif" font-size="23" font-weight="600" letter-spacing=".2">Gärtnerei Werner</text>
+  <circle cx="480" cy="144" r="3" fill="#B6A16B"/>
+  <text x="500" y="151" fill="#173C2B" font-family="DM Sans, Segoe UI, sans-serif" font-size="19" font-weight="500" letter-spacing="1.7">gegründet 1912</text>
+  <text x="260" y="184" fill="#173C2B" font-family="DM Sans, Segoe UI, sans-serif" font-size="17" font-weight="500" letter-spacing="1.1">INHABER: HANS SCHLUKER</text>
+  <text x="260" y="218" fill="#173C2B" font-family="DM Sans, Segoe UI, sans-serif" font-size="18" font-weight="400">Abschluss von Dauergrabpflegeverträgen</text>
+</svg>
